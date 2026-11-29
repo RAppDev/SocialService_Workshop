@@ -69,14 +69,66 @@
   .lock { color:var(--grey); }
   .automsg { background:var(--readybg); color:var(--ready); border-radius:10px; padding:10px 14px; font-weight:700; font-size:17px; text-align:center; margin-bottom:6px; }
   .spotgrid { display:grid; grid-template-columns:repeat(3, 1fr); gap:12px; }
-  @media (max-width: 860px) { .spotgrid { grid-template-columns:1fr; } }
+  @media screen and (max-width: 860px) { .spotgrid { grid-template-columns:1fr; } }
   .linkbtn { background:none; border:0; color:var(--grey); text-decoration:underline; font:inherit; font-size:13px; cursor:pointer; }
-  @media (max-width: 860px) { .groups, .compare, .docs { grid-template-columns:1fr; } .kv { grid-template-columns:100px 1fr; } }
+  @media screen and (max-width: 860px) { .groups, .compare, .docs { grid-template-columns:1fr; } .kv { grid-template-columns:100px 1fr; } }
   .brand { display:flex; align-items:center; gap:14px; }
   .logo { background:#fff; border-radius:8px; padding:5px 7px; display:flex; align-items:center; flex:none; }
   .logo img { height:52px; width:auto; display:block; }
   .by { font-size:13px; color:#EDE5DB; }
   footer.credit { text-align:center; color:var(--grey); font-size:13px; padding:18px 12px 26px; }
+  /* ---------- Report ---------- */
+  .toolbar { display:flex; gap:10px; flex-wrap:wrap; align-items:center; justify-content:center; margin-top:12px; }
+  .toolbar label { display:flex; gap:6px; align-items:center; font-weight:600; background:var(--light); border-radius:8px; padding:7px 12px; cursor:pointer; }
+  .toolbar input { width:18px; height:18px; }
+  .report { background:#fff; border:1px solid var(--line); border-radius:10px; padding:26px 30px; margin-bottom:18px; font-size:15px; }
+  .report.editing { outline:3px dashed var(--coral); outline-offset:4px; }
+  .report .rhead { display:flex; justify-content:space-between; align-items:center; gap:14px; border-bottom:3px solid var(--teal); padding-bottom:12px; margin-bottom:6px; }
+  .report .rhead img { height:58px; }
+  .report h1 { font-size:23px; margin:0; color:var(--teal); }
+  .report .meta { color:var(--grey); font-size:14px; margin:2px 0 0; }
+  .report h2 { font-size:18px; color:var(--teal); border-right:5px solid var(--coral); padding-right:9px; margin:22px 0 8px; break-after:avoid; }
+  .report h3 { font-size:15.5px; margin:14px 0 4px; }
+  .report p { margin:4px 0; }
+  .report .fill { background:#FFF8D6; border-bottom:1px dashed var(--grey); padding:0 6px; min-width:120px; display:inline-block; }
+  .kpis { display:grid; grid-template-columns:repeat(5, 1fr); gap:8px; }
+  .kpi { background:var(--light); border-radius:8px; padding:8px; text-align:center; }
+  .kpi b { display:block; font-size:22px; color:var(--teal); line-height:1.3; } .kpi span { font-size:12.5px; color:var(--grey); }
+  table.rt { width:100%; border-collapse:collapse; font-size:13px; table-layout:fixed; }
+  table.rt .tag { white-space:normal; display:inline-block; }
+  table.rt th { background:var(--teal); color:#fff; padding:6px; text-align:right; font-weight:600; }
+  table.rt td { border-bottom:1px solid var(--line); padding:5px 6px; vertical-align:top; }
+  table.rt tr:nth-child(even) td { background:#FAF8F6; }
+  table.rt tr { break-inside:avoid; }
+  .tag { font-size:12px; font-weight:700; border-radius:8px; padding:0 7px; white-space:nowrap; }
+  .tag.sys { background:var(--readybg); color:var(--ready); } .tag.emp { background:#E8E4F4; color:#4B3F8A; } .tag.miss { background:var(--missbg); color:var(--miss); } .tag.wait { background:var(--light); color:var(--grey); } .tag.ref { background:var(--specbg); color:var(--spec); }
+  .fam { border:1px solid var(--line); border-radius:8px; padding:8px 12px; margin-bottom:8px; break-inside:avoid; }
+  .fam b.f { color:var(--teal); }
+  .chart { margin:6px 0 4px; }
+  .hrow { display:grid; grid-template-columns:150px 1fr 70px; gap:8px; align-items:center; margin:4px 0; font-size:13.5px; }
+  .track { background:var(--light); border-radius:5px; height:18px; overflow:hidden; }
+  .track div { height:100%; background:var(--teal); border-radius:5px; }
+  .track div.hi { background:var(--coral); }
+  .finding { background:var(--sand); border-radius:8px; padding:7px 11px; margin:6px 0 2px; }
+  .rel { font-size:12.5px; font-weight:700; border-radius:8px; padding:1px 8px; margin-inline-start:6px; }
+  .rel.s { background:#F3D9DF; color:var(--teal); } .rel.m { background:var(--missbg); color:var(--miss); } .rel.w { background:var(--light); color:var(--grey); }
+  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:10px 22px; }
+  .grid2 > div { break-inside:avoid; }
+  ol.recs { padding-inline-start:22px; margin:6px 0; } ol.recs li { margin-bottom:6px; }
+  .del { background:none; border:0; color:var(--spec); cursor:pointer; font-size:13px; margin-inline-start:6px; }
+  .sign { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:16px; }
+  .sign div { border-top:1px solid var(--grey); padding-top:6px; color:var(--grey); font-size:13.5px; }
+  .rfoot { color:var(--grey); font-size:12px; text-align:center; margin-top:18px; border-top:1px solid var(--line); padding-top:8px; }
+  @media screen and (max-width: 860px) { .kpis { grid-template-columns:repeat(2, 1fr); } .grid2 { grid-template-columns:1fr; } .hrow { grid-template-columns:105px 1fr 56px; } .report { padding:16px; } table.rt { font-size:12px; } }
+  @media print {
+    @page { size:A4; margin:12mm; }
+    * { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+    body { background:#fff; font-size:13px; }
+    header, .score, footer.credit, main > :not(#report), .noprint { display:none !important; }
+    main { max-width:none; padding:0; }
+    .report { border:0; padding:0; margin:0; outline:0 !important; }
+    .report h2 { margin-top:16px; }
+  }
 </style>
 </head>
 <body>
@@ -148,6 +200,25 @@
     <p class="center" id="c2-detail" style="margin-top:12px"></p>
     <div class="msg">النظام ينجز المعاملات البسيطة في ثوانٍ… والموظف يقرر في الحالات التي تحتاجه، ويراجع عيّنة للجودة.</div>
   </div>
+
+  <!-- REPORT -->
+  <div class="card hidden" id="rep-card">
+    <h2><span class="num">5</span>تقرير اليوم</h2>
+    <p>اضغطوا الزر لإنشاء تقرير فيه كل الطلبات، والموظف المسؤول عن كل طلب، والطلبات المترابطة للأسرة الواحدة، وتحليل للسجل، وتوصيات. ثم راجعوه، وعدّلوا ما تريدون، ونزّلوه PDF.</p>
+    <div class="center" id="rep-make-wrap"><button class="btn big" id="rep-make">أنشئوا التقرير بضغطة واحدة</button></div>
+    <div id="rep-tools" class="hidden">
+      <div class="toolbar">
+        <button class="btn alt" id="rep-edit">تعديل التقرير</button>
+        <button class="btn alt small" id="rep-redo">إنشاء التقرير من جديد</button>
+      </div>
+      <div class="toolbar">
+        <label><input type="checkbox" id="rep-ok"> راجعنا التقرير وتأكدنا من صحته</label>
+        <button class="btn" id="rep-pdf" disabled>تنزيل PDF</button>
+      </div>
+      <p class="muted center" style="margin:6px 0 0">في نافذة الطباعة، اختاروا «حفظ بتنسيق PDF» بدل الطابعة.</p>
+    </div>
+  </div>
+  <article class="report hidden" id="report"></article>
 
   <div class="center"><button class="btn alt small" id="reset">ابدأوا من جديد</button></div>
 </main>
@@ -286,9 +357,121 @@ function tickTimers() {
 let resetArmed = false;
 $('reset').onclick = () => {
   if (!resetArmed) { resetArmed = true; $('reset').textContent = 'اضغطوا مرة أخرى للتأكيد'; setTimeout(() => { resetArmed = false; $('reset').textContent = 'ابدأوا من جديد'; }, 4000); return; }
-  resetArmed = false; $('reset').textContent = 'ابدأوا من جديد'; st = fresh(); processing = false; save(); renderAll(); window.scrollTo({ top: 0, behavior: 'smooth' });
+  resetArmed = false; $('reset').textContent = 'ابدأوا من جديد'; st = fresh(); processing = false; $('report').innerHTML = ''; setEditing(false); save(); renderAll(); window.scrollTo({ top: 0, behavior: 'smooth' });
 };
-function renderAll() { renderR1(); renderR2(); renderCompare(); tickTimers(); }
+// ---------- Report ----------
+const REPORT = {"staff":{"ضغوط مالية":"أ. سالم راشد","خلافات أسرية":"أ. عائشة محمد","حماية طفل":"أ. عائشة محمد","رعاية كبار السن":"أ. فاطمة علي","رعاية أصحاب الهمم":"أ. فاطمة علي","تعثر دراسي للأبناء":"أ. يوسف حسن"},"families":[{"file":"F-301","ids":["R-2412","R-2406"],"prior":"لا توجد طلبات سابقة","note":"رب الأسرة فقد عمله (R-2412)، وابنه في الصف السابع تراجع مستواه (R-2406). الضغط المالي قد يؤثر في دراسة الأبناء: يُدرس الطلبان معاً، وعند أخصائي واحد."},{"file":"F-317","ids":["R-2416","R-2419"],"prior":"طلب سابق (2025): خلافات أسرية، أُحيل إلى أخصائي","note":"أرسل النظام للأسرة رسالة آلية تطلب عقد الزواج (R-2416)، بينما تقول الأم في طلب آخر إنها تخاف على نفسها وعلى أطفالها (R-2419). الطلب الثاني يغيّر طريقة التعامل مع الأول: يجب أن يتواصل أخصائي مع الأم قبل أي رسالة آلية."},{"file":"F-322","ids":["R-2409","R-2418"],"prior":"طلب سابق (2024): ضغوط مالية، اعتُمد","note":"الأسرة تطلب رعاية منزلية لأب مسن (R-2409)، ولديها مولود جديد (R-2418). عبء رعاية مضاعف على الأسرة: يُقترح التواصل معها لعرض الخدمات المتاحة معاً."}],"analysis":{"n":500,"region":[{"k":"أ","n":161,"v":6.7},{"k":"ب","n":121,"v":7.1},{"k":"ج","n":124,"v":10.9},{"k":"د","n":94,"v":7.6}],"regionAll":8,"wait":[{"k":"5 أيام أو أقل","n":188,"v":3.93},{"k":"6 إلى 10 أيام","n":162,"v":3.46},{"k":"11 إلى 15 يوماً","n":92,"v":2.79},{"k":"أكثر من 15 يوماً","n":58,"v":2.26}],"waitR":-0.62,"docs":[{"k":"مكتملة","n":407,"v":7.8},{"k":"ناقصة","n":93,"v":8.8}],"docsR":0.08,"work":[{"k":"لا يعمل","n":145,"v":20},{"k":"يعمل","n":282,"v":16},{"k":"متقاعد","n":73,"v":12}],"workR":0.06}};
+const LOGO_SRC = document.querySelector('.logo img').src;
+const rel = r => { const a = Math.abs(r); return a >= 0.5 ? ['s', 'علاقة قوية'] : a >= 0.3 ? ['m', 'علاقة متوسطة'] : ['w', 'علاقة ضعيفة']; };
+const fmtNum = v => String(v);
+function bars(rows, unit, hiKey) {
+  const max = Math.max(...rows.map(r => r.v));
+  return '<div class="chart">' + rows.map(r => `<div class="hrow"><span>${esc(r.k)} <span class="muted">(${r.n})</span></span><div class="track"><div class="${r.k === hiKey ? 'hi' : ''}" style="width:${Math.max(4, 100 * r.v / max)}%"></div></div><b>${fmtNum(r.v)} ${unit}</b></div>`).join('') + '</div>';
+}
+function decisionOf(r) {
+  const lane = r.pred.lane;
+  if (lane === 'ready') { const sp = st.r2.spot[r.id]; return sp === 'ref' ? ['ref', 'أعاده الموظف إلى أخصائي بعد التدقيق'] : sp === 'ok' ? ['sys', 'اعتمده النظام (دُقّق: سليم)'] : ['sys', 'اعتمده النظام']; }
+  if (lane === 'missing') return ['miss', 'طُلب المستند: ' + r.missing];
+  const d = st.r2.dec[r.id];
+  return d === 'ok' ? ['emp', 'اعتمده الموظف'] : d === 'ref' ? ['ref', 'أحاله الموظف إلى أخصائي'] : ['wait', 'لم يُقرَّر بعد'];
+}
+function expectedOf(r) {
+  const lane = r.pred.lane;
+  if (lane === 'ready') { const sp = st.r2.spot[r.id]; if (sp === 'ref') return 'يحددها الأخصائي'; return 'يوم إلى يومين'; }
+  if (lane === 'missing') return 'بعد وصول المستند';
+  const d = st.r2.dec[r.id];
+  return d === 'ok' ? 'اليوم' : d === 'ref' ? 'يحددها الأخصائي' : '—';
+}
+function familyOf(id) { return REPORT.families.find(f => f.ids.includes(id)); }
+function buildRecs() {
+  const A = REPORT.analysis, recs = [];
+  const reg = [...A.region].sort((a, b) => b.v - a.v), slow = reg[0], others = A.region.filter(r => r.k !== slow.k);
+  const othersAvg = Math.round(10 * others.reduce((x, r) => x + r.v * r.n, 0) / others.reduce((x, r) => x + r.n, 0)) / 10;
+  recs.push(`المنطقة ${slow.k} هي الأبطأ: ${slow.v} يوماً في المتوسط، مقابل ${othersAvg} في المناطق الأخرى. نقترح دراسة السبب فيها (عدد الموظفين، أو نوع الطلبات) قبل أي قرار.`);
+  const fast = A.wait[0], slowW = A.wait[A.wait.length - 1];
+  recs.push(`الرضا ينخفض كلما طال الانتظار: الأسر التي انتظرت ${fast.k} رضاها ${fast.v} من 5، ومن انتظرت ${slowW.k} رضاها ${slowW.v} من 5. نقترح هدفاً واضحاً للرد الأول على كل طلب.`);
+  const dk = A.docs.find(d => d.k === 'ناقصة'), dc = A.docs.find(d => d.k === 'مكتملة');
+  recs.push(`الطلبات بمستندات ناقصة تستغرق ${dk.v} يوماً مقابل ${dc.v} للمكتملة. الفرق صغير، لكن يمكن تقليله إذا تحقق النظام من المستندات عند التقديم وطلب الناقص في اليوم نفسه، كما فعل اليوم.`);
+  REPORT.families.forEach(f => recs.push(`ملف الأسرة ${f.file} (${f.ids.join(' و')}): ${f.note}`));
+  const spotRef = SPOT.filter(id => st.r2.spot[id] === 'ref');
+  if (spotRef.length) recs.push(`أعاد تدقيق الجودة ${spotRef.length === 1 ? 'طلباً واحداً' : spotRef.length + ' طلبات'} (${spotRef.join('، ')}) إلى أخصائي بعد أن اعتمده النظام. نقترح أن يستمر تدقيق عيّنة من الاعتمادات الآلية كل يوم، وأن يُضاف ما وُجد إلى كلمات الخطر في النظام.`);
+  else recs.push('لم يجد تدقيق الجودة مشكلة في العيّنة. نقترح أن يستمر تدقيق عيّنة من الاعتمادات الآلية كل يوم، لأن الأخطاء النادرة لا تظهر إلا بالمراجعة.');
+  const und = forEmployee.filter(r => !st.r2.dec[r.id]);
+  if (und.length) recs.push(`ما زالت ${und.length} طلبات بانتظار قرار الموظف (${und.map(r => r.id).join('، ')}).`);
+  return recs;
+}
+function buildReport() {
+  const A = REPORT.analysis;
+  const today = new Date().toLocaleDateString('ar-AE-u-nu-latn', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
+  const ok = forEmployee.filter(r => st.r2.dec[r.id] === 'ok').length, ref = forEmployee.filter(r => st.r2.dec[r.id] === 'ref').length;
+  const r1t = st.r1.end ? `${r1Done()} من 20 في ${fmt(Math.min(r1Elapsed(), R1_SECONDS))}` : 'لم تُلعب';
+  const r2t = st.r2.end ? `20 من 20 في ${fmt(r2Elapsed())}` : '—';
+  const rows = REQS.map(r => { const [c, t] = decisionOf(r); const f = familyOf(r.id); return `<tr><td><b>${r.id}</b></td><td>${esc(r.service)}<br><span class="muted">${esc(r.type)}</span></td><td>${esc(r.desc)}</td><td><span class="tag ${c}">${esc(t)}</span></td><td>${esc(REPORT.staff[r.service] || '—')}</td><td>${esc(expectedOf(r))}</td><td>${f ? `<b>${f.file}</b>` : '—'}</td></tr>`; }).join('');
+  const fams = REPORT.families.map(f => `<div class="fam"><b class="f">ملف الأسرة ${f.file}</b> · الطلبات اليوم: ${f.ids.join('، ')} · السجل: ${esc(f.prior)}<p>${esc(f.note)}</p></div>`).join('');
+  const [wc, wl] = rel(A.waitR), [dc, dl] = rel(A.docsR), [kc, kl] = rel(A.workR);
+  const slow = [...A.region].sort((a, b) => b.v - a.v)[0];
+  const work = A.work.find(w => w.k === 'لا يعمل'), workY = A.work.find(w => w.k === 'يعمل');
+  return `
+  <div class="rhead"><div><h1>تقرير إنجاز المعاملات</h1><p class="meta">التاريخ: ${today} · المجموعة: <span class="fill">اكتبوا اسم المجموعة</span></p><p class="meta">بيانات وهمية أُعدّت للتدريب فقط.</p></div><img src="${LOGO_SRC}" alt="شعار جامعة زايد"></div>
+
+  <h2>1. ملخص اليوم</h2>
+  <div class="kpis"><div class="kpi"><b>20</b><span>طلباً وصل اليوم</span></div><div class="kpi"><b>${autoReady.length}</b><span>اعتمدها النظام</span></div><div class="kpi"><b>${autoMissing.length}</b><span>طلب النظام مستنداتها</span></div><div class="kpi"><b>${forEmployee.length}</b><span>قرّرها الموظف</span></div><div class="kpi"><b>${SPOT.filter(id => st.r2.spot[id]).length}</b><span>دُقّقت للجودة</span></div></div>
+  <p style="margin-top:8px">الجولة الأولى (يدوياً): <b>${r1t}</b>. الجولة الثانية (مع الذكاء الاصطناعي): <b>${r2t}</b>. قرّر الموظف ${forEmployee.length} طلبات: ${ref === 0 ? 'اعتمدها كلها' : ok === 0 ? 'أحالها كلها إلى أخصائي' : `اعتمد ${ok}، وأحال ${ref} إلى أخصائي`}${ok + ref < forEmployee.length ? '، وبقي بعضها دون قرار' : ''}.</p>
+
+  <h2>2. كل الطلبات</h2>
+  <table class="rt"><colgroup><col style="width:8%"><col style="width:13%"><col style="width:29%"><col style="width:19%"><col style="width:11%"><col style="width:11%"><col style="width:9%"></colgroup><thead><tr><th>الطلب</th><th>الخدمة</th><th>الوصف</th><th>القرار</th><th>الموظف المسؤول</th><th>الإنجاز المتوقع</th><th>ملف الأسرة</th></tr></thead><tbody>${rows}</tbody></table>
+  <p class="muted">أسماء الموظفين وأرقام ملفات الأسر وهمية.</p>
+
+  <h2>3. طلبات مترابطة للأسرة الواحدة</h2>
+  <p>النظام يتوقع لكل طلب وحده. لكن بعض الطلبات تأتي من الأسرة نفسها، وما يحدث لأحد أفرادها قد يؤثر في الآخرين:</p>
+  ${fams}
+
+  <h2>4. تحليل السجل (${A.n} طلب سابق)</h2>
+  <div class="grid2">
+    <div><h3>المنطقة ومدة الاستجابة</h3>${bars(A.region.map(r => ({ ...r, k: 'المنطقة ' + r.k })), 'يوم', 'المنطقة ' + slow.k)}<div class="finding">المنطقة ${slow.k} هي الأبطأ بفارق واضح عن غيرها.</div></div>
+    <div><h3>مدة الانتظار ورضا الأسرة <span class="rel ${wc}">${wl} (${A.waitR})</span></h3>${bars(A.wait, 'من 5')}<div class="finding">كلما طال الانتظار، انخفض رضا الأسرة.</div></div>
+    <div><h3>المستندات ومدة الإنجاز <span class="rel ${dc}">${dl} (${A.docsR})</span></h3>${bars(A.docs.map(d => ({ ...d, k: 'مستندات ' + d.k })), 'يوم', 'مستندات ناقصة')}<div class="finding">الطلبات الناقصة أبطأ ${(d => d >= 0.8 && d <= 1.2 ? 'بيوم واحد تقريباً' : 'بنحو ' + d + ' يوم')(Math.round(10 * (A.docs[1].v - A.docs[0].v)) / 10)} في المتوسط، لكن العلاقة ضعيفة: نقص المستندات ليس السبب الرئيسي للتأخير.</div></div>
+    <div><h3>عمل رب الأسرة وغياب الأبناء عن المدرسة <span class="rel ${kc}">${kl} (${A.workR})</span></h3>${bars(A.work.map(w => ({ ...w, k: 'رب الأسرة ' + w.k })), '%', 'رب الأسرة لا يعمل')}<div class="finding">الغياب أعلى قليلاً عندما لا يعمل رب الأسرة (${work.v}% مقابل ${workY.v}%)، لكن العلاقة ضعيفة: لا نبني عليها قراراً وحدها.</div></div>
+  </div>
+  <p class="muted">الرقم بين القوسين معامل الارتباط (Correlation): من −1 إلى 1. كلما ابتعد عن الصفر كانت العلاقة أقوى. والعلاقة لا تعني أن أحدهما سبب الآخر.</p>
+
+  <h2>5. التوصيات</h2>
+  <p class="muted noprint">مقترحات كتبها النظام من الأرقام. راجعوها: احذفوا ما لا ترونه مناسباً، وأضيفوا توصياتكم.</p>
+  <ol class="recs" id="recs">${buildRecs().map(t => `<li>${esc(t)}<button class="del noprint" contenteditable="false" title="حذف">✕ حذف</button></li>`).join('')}</ol>
+  <div class="noprint"><button class="btn alt small" id="rec-add" contenteditable="false">+ أضيفوا توصية</button></div>
+
+  <h2>6. المراجعة والاعتماد</h2>
+  <p>راجعنا هذا التقرير، وتأكدنا من القرارات والتوصيات قبل اعتماده.</p>
+  <div class="sign"><div>الاسم: <span class="fill">اكتبوا الاسم</span></div><div>التوقيع:</div></div>
+  <div class="rfoot">تقرير تدريبي من موقع «إنجاز المعاملات بالذكاء الاصطناعي» · جامعة زايد · بيانات وهمية</div>`;
+}
+let editing = false;
+function wireReport() {
+  const rep = $('report');
+  rep.querySelectorAll('.del').forEach(b => b.onclick = () => { b.parentElement.remove(); saveReport(); });
+  const add = $('rec-add'); if (add) add.onclick = () => { const li = document.createElement('li'); li.innerHTML = 'اكتبوا توصيتكم هنا<button class="del noprint" contenteditable="false" title="حذف">✕ حذف</button>'; $('recs').appendChild(li); wireReport(); setEditing(true); saveReport(); const r = document.createRange(); r.selectNodeContents(li.firstChild); const s = getSelection(); s.removeAllRanges(); s.addRange(r); };
+}
+function saveReport() { st.report = $('report').innerHTML; st.reportOk = false; $('rep-ok').checked = false; $('rep-pdf').disabled = true; save(); }
+function setEditing(on) { editing = on; const rep = $('report'); rep.contentEditable = on ? 'true' : 'false'; rep.classList.toggle('editing', on); $('rep-edit').textContent = on ? 'إنهاء التعديل' : 'تعديل التقرير'; }
+$('report').addEventListener('input', () => { clearTimeout(window.__rt); window.__rt = setTimeout(saveReport, 400); });
+function makeReport() { $('report').innerHTML = buildReport(); setEditing(false); saveReport(); renderAll(); $('report').scrollIntoView({ behavior: 'smooth' }); }
+$('rep-make').onclick = makeReport;
+let redoArmed = false;
+$('rep-redo').onclick = () => { if (!redoArmed) { redoArmed = true; $('rep-redo').textContent = 'ستُحذف تعديلاتكم. اضغطوا مرة أخرى للتأكيد'; setTimeout(() => { redoArmed = false; $('rep-redo').textContent = 'إنشاء التقرير من جديد'; }, 4000); return; } redoArmed = false; $('rep-redo').textContent = 'إنشاء التقرير من جديد'; makeReport(); };
+$('rep-edit').onclick = () => setEditing(!editing);
+$('rep-ok').onchange = () => { st.reportOk = $('rep-ok').checked; $('rep-pdf').disabled = !st.reportOk; save(); };
+$('rep-pdf').onclick = () => { if (!st.reportOk) return; setEditing(false); const t = document.title; document.title = 'تقرير_إنجاز_المعاملات'; window.print(); document.title = t; };
+function renderReport() {
+  const show = !!st.r2.end && !!st.r2.spotDone;
+  $('rep-card').classList.toggle('hidden', !show);
+  const has = show && !!st.report;
+  $('rep-make-wrap').classList.toggle('hidden', has);
+  $('rep-tools').classList.toggle('hidden', !has);
+  $('report').classList.toggle('hidden', !has);
+  if (has && !$('report').innerHTML) { $('report').innerHTML = st.report; wireReport(); }
+  if (has) { wireReport(); $('rep-ok').checked = !!st.reportOk; $('rep-pdf').disabled = !st.reportOk; }
+}
+function renderAll() { renderR1(); renderR2(); renderCompare(); renderReport(); tickTimers(); }
 setInterval(tickTimers, 250);
 renderAll();
 </script>
